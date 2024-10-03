@@ -1,0 +1,1 @@
+Küsisime AI Gemini käest
