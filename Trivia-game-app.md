@@ -2,7 +2,6 @@
 
 **Project Focus** - Create a trivia game where users can play solo or with friends, answer random questions from various categories, and keep track of their scores.
 
-**Projekti teekond** - panime algse tegevusplaani paika, kirjutasime osa valmis, aurtledes juhendajaga ilmnesid uued asjaolud, pidime suuri muudatusi tegema.
 
 
 **Jaanika Teearu , TA-23**
@@ -25,6 +24,8 @@
 
 
 **Projekti teekond** - panime algse tegevusplaani paika, kirjutasime osa valmis, aurtledes juhendajaga ilmnesid uued asjaolud, pidime suuri muudatusi tegema.
+
+Panime esimese versiooni Zone-i üles.
 
 **Algne plaan** - JavaScript, HTML, Stiil- Tailwind
 
