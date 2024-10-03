@@ -2,7 +2,7 @@
 
 **Project Focus** - Create a trivia game where users can play solo or with friends, answer random questions from various categories, and keep track of their scores.
 
-**Projekti valmimine** - panime algse tegevusplaani paika,
+**Projekti teekond** - panime algse tegevusplaani paika, 
 
 
 **Jaanika Teearu , TA-23**
