@@ -1,6 +1,6 @@
-AI Help - AI helps generate the question database, suggest algorithms for scoring, and create UI components for the quiz game.
+**AI Help** - AI helps generate the question database, suggest algorithms for scoring, and create UI components for the quiz game.
 
-Project Focus - Create a trivia game where users can play solo or with friends, answer random questions from various categories, and keep track of their scores.
+**Project Focus** - Create a trivia game where users can play solo or with friends, answer random questions from various categories, and keep track of their scores.
 
 Jaanika Teearu , TA-23
 
