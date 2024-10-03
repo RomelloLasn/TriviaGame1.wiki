@@ -1,4 +1,4 @@
-Küsisime AI käest
+**Küsisime AI käest**
 (ChatGPT)
 Panime nõuded sisse ja lasime genereerida koodi.
 
