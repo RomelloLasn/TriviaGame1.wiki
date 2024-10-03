@@ -2,21 +2,21 @@
 
 **Project Focus** - Create a trivia game where users can play solo or with friends, answer random questions from various categories, and keep track of their scores.
 
-Jaanika Teearu , TA-23
+**Jaanika Teearu , TA-23**
 
-Kristo-Steven Altmäe , TAK-22
+**Kristo-Steven Altmäe , TAK-22**
 
-Mikk Maltis , TAK-22
+**Mikk Maltis , TAK-22**
 
-Romello Lasn , TAK-22
+**Romello Lasn , TAK-22**
 
-Remo Tammela , TAK-23
+**Remo Tammela , TAK-23**
 
-Robby Šaukštelis , TAK-23
+**Robby Šaukštelis , TAK-23**
 
-Nora Valk , TA-24
+**Nora Valk , TA-24**
 
-Kevin Siim , TA-24
+**Kevin Siim , TA-24**
 
-Ralf Sebastian Anvelt , TA-24
+**Ralf Sebastian Anvelt , TA-24**
 
