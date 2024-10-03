@@ -30,4 +30,7 @@
 
 **Uus plaan** - Laravel, VUE, VITE, Laravel Tailwind
 
+![image](https://github.com/user-attachments/assets/2d3eb94c-5b5f-4236-a1cb-68f24ef8100f)
+
+
 
