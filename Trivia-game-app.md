@@ -4,7 +4,7 @@
 
 
 
-**Jaanika Teearu , TA-23**
+**Jaanika Teearu , TA-23** Olin projektijuhi rollis, jälgisin kuidas läheb, mida keegi oskab. Õppisin rohkem git'i kasutama teisi õpetades. Kõik said teha vähemalt ühe commiti. Samuti võõrast koodist aru saama teistega kommentaare lisades.
 
 **Kristo-Steven Altmäe , TAK-22**  
 Kogusin infot masin nägemise kohta, arutlesin, mängisin kalamängu, kasutasin AI, tegelesin githubiga.
