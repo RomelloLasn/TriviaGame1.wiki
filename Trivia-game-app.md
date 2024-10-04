@@ -40,8 +40,7 @@ Panime esimese versiooni Zone-i üles.
 
 **Uus plaan** - Laravel, VUE, VITE, Laravel Tailwind
 
-![image](https://github.com/user-attachments/assets/2d3eb94c-5b5f-4236-a1cb-68f24ef8100f)
-
-Roheline - Ette antud nõuded.
-Must - Meie lahendus.
+![image](https://github.com/user-attachments/assets/2d3eb94c-5b5f-4236-a1cb-68f24ef8100f)  
+ Roheline - Ette antud nõuded.  
+Must - Meie lahendus.  
 Sinine - Lisandunud nõuded ja lahendused.
