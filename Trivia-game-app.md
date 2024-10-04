@@ -6,7 +6,7 @@
 
 **Jaanika Teearu , TA-23**
 
-**Kristo-Steven Altmäe , TAK-22**
+**Kristo-Steven Altmäe , TAK-22**  
 Kogusin infot masin nägemise kohta, arutlesin, mängisin kalamängu, kasutasin AI, tegelesin githubiga.
 
 **Mikk Maltis , TAK-22**
@@ -32,7 +32,7 @@ Kirjutasin VSCode-is mida mingi koodi rida teeb.
 **Ralf Sebastian Anvelt , TA-24**  
 Pakkusin välja mõningad ideed, mõtlesin kaasa. Vestlesin ChatGPT-ga, sain temalt mängu jaoks küsimusi ja vastuseid. Kommenteerisin VSCode-is, mida mingi koodi rida teeb. Kasutasin esimest korda Github-i ja ChatGPT-d.
 
-**Projekti teekond** - panime algse tegevusplaani paika, kirjutasime osa valmis, aurtledes juhendajaga ilmnesid uued asjaolud, pidime suuri muudatusi tegema, lõpuks Laraveliga ei tulnud välja ja kasutame esimest versiooni. Git-iga on palju mässamist olnud.
+**Projekti teekond** - panime algse tegevusplaani paika, kirjutasime osa valmis, aurtledes juhendajaga ilmnesid uued asjaolud, pidime suuri muudatusi tegema, lõpuks Laraveliga ei tulnud välja ja kasutame esimest versiooni. Git-iga oli palju mässamist.
 
 Panime esimese versiooni Zone-i üles.
 
