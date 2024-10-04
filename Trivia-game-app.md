@@ -10,6 +10,7 @@
 Kogusin infot masin nägemise kohta, arutlesin, mängisin kalamängu, kasutasin AI, tegelesin githubiga.
 
 **Mikk Maltis , TAK-22**
+
 Proovisin teha Laraveli, SQL andmebaasi ja Vue-ga mälumängu, aga rikkusin branchid ära ja pidin selle main branchist ära kustutama, õnneks meil on olemas tavaline Javascriptiga tehtud mäng, aga seal on lihtsalt see probleem, et vastuseid näeb inspect elementi kasutades.
 
 **Romello Lasn , TAK-22**
