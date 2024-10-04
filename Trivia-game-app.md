@@ -18,6 +18,7 @@
 
 **Nora Valk , TA-24**  
 Tegin dokumentatsiooni ja kuulasin, mis teised arutavad.  
+Õppisin GitHubi kasutama.
 
 
 **Kevin Siim , TA-24**
