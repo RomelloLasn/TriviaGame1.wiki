@@ -7,6 +7,7 @@
 **Jaanika Teearu , TA-23**
 
 **Kristo-Steven Altmäe , TAK-22**
+Kogusin infot masin nägemise kohta, arutlesin, mängisin kalamängu, kasutasin AI, tegelesin githubiga.
 
 **Mikk Maltis , TAK-22**
 
