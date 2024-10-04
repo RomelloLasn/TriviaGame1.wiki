@@ -27,7 +27,7 @@ Kirjutasin VSCode-is mida mingi koodi rida teeb.
 Õppisin kuidas uues meeskonnas koostööd teha ning kuidas GitHubiga rohkem kasutada.
 
 **Ralf Sebastian Anvelt , TA-24**
-
+Pakkusin välja mõningad ideed, mõtlesin kaasa. Vestlesin ChatGPT-ga, sain temalt mängu jaoks küsimusi ja vastuseid. Kommenteerisin VSCode-is, mida mingi koodi rida teeb. Kasutasin esimest korda Github-i ja ChatGPT-d.
 
 **Projekti teekond** - panime algse tegevusplaani paika, kirjutasime osa valmis, aurtledes juhendajaga ilmnesid uued asjaolud, pidime suuri muudatusi tegema.
 
