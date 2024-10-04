@@ -16,7 +16,9 @@
 
 **Robby Šaukštelis , TAK-23**
 
-**Nora Valk , TA-24**
+**Nora Valk , TA-24**  
+Tegin dokumentatsiooni ja kuulasin, mis teised arutavad.  
+
 
 **Kevin Siim , TA-24**
 
