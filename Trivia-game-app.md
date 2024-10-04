@@ -20,19 +20,19 @@ Proovisin teha Laraveli, SQL andmebaasi ja Vue-ga mälumängu, aga rikkusin bran
 **Robby Šaukštelis , TAK-23**
 
 **Nora Valk , TA-24**  
-Tegin dokumentatsiooni ja kuulasin, mis teised arutavad.  
+Tegin dokumentatsiooni, kommenteerisin, mida mingi koodi rida teeb ja kuulasin, mis teised arutavad.  
 Õppisin GitHubi kasutama.
 
 
-**Kevin Siim , TA-24** 
+**Kevin Siim , TA-24**   
 Osalesin aktiivselt ideede jagamisel. Vaatasin, mida vanemad olijad teevad ja üritasin arusaada. 
 Kirjutasin VSCode-is mida mingi koodi rida teeb. 
 Õppisin kuidas uues meeskonnas koostööd teha ning kuidas GitHubiga rohkem kasutada.
 
-**Ralf Sebastian Anvelt , TA-24**
+**Ralf Sebastian Anvelt , TA-24**  
 Pakkusin välja mõningad ideed, mõtlesin kaasa. Vestlesin ChatGPT-ga, sain temalt mängu jaoks küsimusi ja vastuseid. Kommenteerisin VSCode-is, mida mingi koodi rida teeb. Kasutasin esimest korda Github-i ja ChatGPT-d.
 
-**Projekti teekond** - panime algse tegevusplaani paika, kirjutasime osa valmis, aurtledes juhendajaga ilmnesid uued asjaolud, pidime suuri muudatusi tegema.
+**Projekti teekond** - panime algse tegevusplaani paika, kirjutasime osa valmis, aurtledes juhendajaga ilmnesid uued asjaolud, pidime suuri muudatusi tegema, lõpuks Laraveliga ei tulnud välja ja kasutame esimest versiooni. Git-iga on palju mässamist olnud.
 
 Panime esimese versiooni Zone-i üles.
 
