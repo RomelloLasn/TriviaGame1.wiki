@@ -21,7 +21,10 @@ Tegin dokumentatsiooni ja kuulasin, mis teised arutavad.
 Õppisin GitHubi kasutama.
 
 
-**Kevin Siim , TA-24**
+**Kevin Siim , TA-24** 
+Osalesin aktiivselt ideede jagamisel. Vaatasin, mida vanemad olijad teevad ja üritasin arusaada. 
+Kirjutasin VSCode-is mida mingi koodi rida teeb. 
+Õppisin kuidas uues meeskonnas koostööd teha ning kuidas GitHubiga rohkem kasutada.
 
 **Ralf Sebastian Anvelt , TA-24**
 
