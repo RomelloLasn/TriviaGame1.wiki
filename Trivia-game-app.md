@@ -20,6 +20,7 @@ Tegin osati dokumentatsiooni, kuulasin teiste ideid ja pakkusin välja lahendusi
 **Remo Tammela , TAK-23**
 
 **Robby Šaukštelis , TAK-23**
+Omandasin väga palju uusi oskusi AI kohta, sain teada kuidas talt "Hästi" küsida küsimusi. Samuti tugevdasin oma tiimitöö oskust, aitasin teisi kui oli vaja.
 
 **Nora Valk , TA-24**  
 Tegin dokumentatsiooni, kommenteerisin, mida mingi koodi rida teeb ja kuulasin, mis teised arutavad.  
