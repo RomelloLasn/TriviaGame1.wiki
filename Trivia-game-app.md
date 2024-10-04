@@ -14,7 +14,9 @@ Kogusin infot masin nägemise kohta, arutlesin, mängisin kalamängu, kasutasin 
 Proovisin teha Laraveli, SQL andmebaasi ja Vue-ga mälumängu, aga rikkusin branchid ära ja pidin selle main branchist ära kustutama, õnneks meil on olemas tavaline Javascriptiga tehtud mäng, aga seal on lihtsalt see probleem, et vastuseid näeb inspect elementi kasutades.
 
 **Romello Lasn , TAK-22**
+
 Tegin osati dokumentatsiooni, kuulasin teiste ideid ja pakkusin välja lahendusi
+
 **Remo Tammela , TAK-23**
 
 **Robby Šaukštelis , TAK-23**
